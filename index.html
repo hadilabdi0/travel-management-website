@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b46">
+<title>Go Fly Travel — Visa Application Portal</title>
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="welcome.css">
+<noscript><style>body.is-welcome .app-shell{display:block!important}.lp{display:none!important}</style></noscript>
+</head>
+<body class="is-welcome">
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#" aria-label="Go Fly Travel home"><img class="brand-logo" src="images/logo-on-dark.png" alt="Go Fly Travel"><img class="brand-icon" src="images/icon-on-dark.png" alt="" aria-hidden="true"></a>
+    <div class="side-label">APPLICATION CENTER</div>
+    <nav class="side-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#application"><span class="nav-icon">▤</span> New application</a>
+      <a class="nav-link" href="#help"><span class="nav-icon">?</span> Help & guidance</a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="secure-card"><div><strong>Your journey, simplified.</strong><p>A clearer way to prepare your visa application.</p></div></div>
+      <div class="support"><span class="support-avatar">?</span><div><strong>Need a hand?</strong><a href="#help">Visit help center ↗</a></div></div>
+    </div>
+  </aside>
+  <main class="main-content" id="application">
+    <header class="topbar"><div class="breadcrumb">Application center <span>/</span> <strong id="crumb">New application</strong></div><div class="top-actions"><button class="text-button" id="languageToggle" type="button" aria-label="Change language">文 <span id="languageLabel">English</span>⌄</button><button class="profile-button" type="button" aria-label="Profile">A</button></div></header>
+
+    <section class="help-view" id="help" hidden>
+      <div class="help-hero"><div class="eyebrow"><span class="eyebrow-dot"></span> HELP CENTER</div><h1>How can we help?</h1><p class="welcome-copy">Find quick answers, see what you need to apply, and reach our team.</p></div>
+      <div class="hv-grid">
+        <div class="hv-main">
+          <div class="hv-card"><h2>Frequently asked questions</h2><details class="hv-q" open><summary>Which documents do I need?</summary><p>A copy of your passport identity page is required. A passport-size photo, your travel booking or itinerary, and proof of accommodation or funds are optional unless your destination asks for them. Files can be PDF, JPG or PNG.</p></details><details class="hv-q"><summary>How long must my passport be valid?</summary><p>It must not be expired and must stay valid until your intended departure date. Some countries ask for more (for example, six months after arrival), so also check the embassy or consulate website.</p></details><details class="hv-q"><summary>Who can apply?</summary><p>The applicant must be at least 18 years old. Children or other people included on your passport can be added as travellers in the Travel plans step.</p></details><details class="hv-q"><summary>Can I change my answers before finishing?</summary><p>Yes. Use the Back button to return to any step. The last step shows a full summary so you can check everything first.</p></details><details class="hv-q"><summary>Is my progress saved?</summary><p>Your entries are kept in this browser while the tab stays open, so a refresh will not erase them. For privacy, uploaded files are not kept, so you will need to add them again.</p></details><details class="hv-q"><summary>What is the reference number?</summary><p>After you finish, you receive a unique reference number that starts with GFT. Keep it: you will need it whenever you contact us about your application.</p></details><details class="hv-q"><summary>How do I switch to Arabic or English?</summary><p>Use the language button at the top of any page. The whole portal, including the form and messages, switches instantly.</p></details></div>
+          <div class="hv-card"><h2>Date rules at a glance</h2><ul class="hv-list"><li>Date of birth cannot be in the future, and you must be 18 or older.</li><li>Passport issue date cannot be in the future.</li><li>Arrival and departure dates cannot be in the past.</li><li>Departure must be on or after arrival.</li><li>Your passport must remain valid through your departure date.</li></ul></div>
+        </div>
+        <aside class="hv-side">
+          <div class="hv-card hv-contact"><h3>Still need help?</h3><p>Write to our team and include your reference number if you have one.</p><a class="button primary" href="mailto:help@example.com">Email support</a><small>help@example.com · Support · Always online</small></div>
+          <div class="hv-card"><h3>Have these ready</h3><ul class="hv-list"><li>A valid passport (and its number)</li><li>Your travel dates and destination</li><li>A copy of your passport identity page</li><li>An email address you can access</li></ul></div>
+          <a class="button secondary hv-back" href="#application">Back to my application</a>
+        </aside>
+      </div>
+    </section>
+    <section class="welcome"><div><div class="eyebrow"><span class="eyebrow-dot"></span> YOUR APPLICATION STARTS HERE</div><h1>Make your next move<br><span>with confidence.</span></h1><p class="welcome-copy">A simple, guided visa application. Take it one step at a time — you can review everything before submitting.</p></div></section>
+    <section class="progress-panel" aria-label="Application progress"><div class="progress-heading"><div><span class="section-kicker">APPLICATION PROGRESS</span><h2 id="progressTitle">Let's get you started</h2></div><span class="step-count" id="stepCount">STEP 1 OF 4</span></div><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><div class="step-labels"><span class="step-label current" data-label-step="0"><i>1</i> Personal details</span><span class="step-label" data-label-step="1"><i>2</i> Travel plans</span><span class="step-label" data-label-step="2"><i>3</i> Documents</span><span class="step-label" data-label-step="3"><i>4</i> Review</span></div></section>
+    <div class="content-grid">
+      <section class="form-card">
+        <div class="form-card-head"><div><div class="section-kicker" id="stepEyebrow">STEP 01 · ABOUT YOU</div><h2 id="formTitle">Personal information</h2><p id="formDescription">Let's start with the basics. Enter your details exactly as they appear on your passport.</p></div><span class="required-note"><span>*</span> Required fields</span></div>
+<div class="draft-note" id="draftNote" hidden><span>We restored the details you entered earlier in this session. Please add your files again.</span><button type="button" id="clearDraft">Clear and start over</button></div>
+        <form id="visaForm" novalidate>
+          <div class="form-step active" data-step="0">
+            <div class="field-grid">
+              <h3 class="field-group">About you</h3>
+              <div class="field full"><label for="fullName">Full name <span>*</span></label><input id="fullName" name="fullName" autocomplete="name" required placeholder="As shown on your passport"><small class="hint">Use the spelling on your passport's identity page.</small></div>
+              <div class="field full"><label for="motherName">Mother's name <span>*</span></label><input id="motherName" name="motherName" autocomplete="off" required placeholder="Mother's full name"></div>
+              <div class="field"><label for="birthDate">Date of birth <span>*</span></label><input type="date" id="birthDate" name="birthDate" autocomplete="bday" required></div>
+              <div class="field"><label for="birthPlace">Place of birth <span>*</span></label><input id="birthPlace" name="birthPlace" autocomplete="off" required placeholder="City, country"></div>
+              <div class="field"><label for="sex">Sex <span>*</span></label><select id="sex" name="sex" required><option value="">Select</option><option>Female</option><option>Male</option></select></div>
+              <div class="field"><label for="maritalStatus">Marital status <span>*</span></label><select id="maritalStatus" name="maritalStatus" required><option value="">Select</option><option>Single</option><option>Married</option><option>Divorced</option><option>Widowed</option></select></div>
+              <div class="field"><label for="nationality">Present nationality <span>*</span></label><select id="nationality" name="nationality" required><option value="">Select nationality</option><option>Algerian</option><option>French</option><option>Moroccan</option><option>Tunisian</option><option>British</option><option>American</option><option>Canadian</option><option>Spanish</option><option>Italian</option><option>Other</option></select></div>
+              <div class="field"><label for="prevNationality">Previous nationality</label><select id="prevNationality" name="prevNationality"><option value="">None</option><option>Algerian</option><option>French</option><option>Moroccan</option><option>Tunisian</option><option>British</option><option>American</option><option>Canadian</option><option>Spanish</option><option>Italian</option><option>Other</option></select><small class="hint">Leave as “None” if you have never held another nationality.</small></div>
+              <div class="field"><label for="religion">Religion</label><select id="religion" name="religion"><option value="">Select</option><option>Muslim</option><option>Christian</option><option>Jewish</option><option>Other</option><option>Prefer not to say</option></select></div>
+              <div class="field"><label for="qualification">Qualification</label><select id="qualification" name="qualification"><option value="">Select</option><option>No formal education</option><option>Primary school</option><option>Secondary / high school</option><option>Vocational / technical</option><option>Bachelor's degree</option><option>Master's degree</option><option>Doctorate</option><option>Other</option></select></div>
+              <div class="field full"><label for="profession">Profession</label><input id="profession" name="profession" autocomplete="organization-title" placeholder="Your current occupation"></div>
+
+              <h3 class="field-group">Passport</h3>
+              <div class="field"><label for="passport">Passport number <span>*</span></label><input id="passport" name="passport" autocomplete="off" required placeholder="Enter passport number"><small class="hint">Double-check each character before continuing.</small></div>
+              <div class="field"><label for="passportPlace">Place of issue <span>*</span></label><input id="passportPlace" name="passportPlace" autocomplete="off" required placeholder="City or issuing authority"></div>
+              <div class="field"><label for="passportIssue">Date of issue <span>*</span></label><input type="date" id="passportIssue" name="passportIssue" required></div>
+              <div class="field"><label for="passportExpiry">Date of expiry <span>*</span></label><input type="date" id="passportExpiry" name="passportExpiry" required></div>
+
+              <h3 class="field-group">Contact &amp; address</h3>
+              <div class="field"><label for="email">Email address <span>*</span></label><input type="email" id="email" name="email" autocomplete="email" required placeholder="you@example.com"><small class="hint">We'll use this for application updates.</small></div>
+              <div class="field"><label for="phone">Phone number</label><input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+213 555 000 000"></div>
+              <div class="field full"><label for="homeAddress">Home address <span>*</span></label><textarea id="homeAddress" name="homeAddress" rows="2" autocomplete="street-address" required placeholder="Street, city, postal code, country"></textarea></div>
+              <div class="field full"><label for="businessAddress">Business address and telephone</label><textarea id="businessAddress" name="businessAddress" rows="2" placeholder="Employer or company, address, phone (if applicable)"></textarea></div>
+            </div>
+          </div>
+          <div class="form-step" data-step="1">
+            <div class="field-grid">
+              <h3 class="field-group">Your trip</h3>
+              <div class="field"><label for="destination">Destination country <span>*</span></label><select id="destination" name="destination" required><option value="">Choose a destination</option><option>France</option><option>Spain</option><option>Italy</option><option>Germany</option><option>Canada</option><option>United Kingdom</option><option>United States</option><option>Turkey</option><option>Other</option></select></div>
+              <div class="field"><label for="visaType">Purpose of travel <span>*</span></label><select id="visaType" name="visaType" required><option value="">Choose a purpose</option><option>Tourism / Holiday</option><option>Study</option><option>Business</option><option>Work</option><option>Umrah</option><option>Hajj</option><option>Residence</option><option>Family visit</option><option>Transit</option><option>Diplomatic</option><option>Other</option></select></div>
+              <div class="field"><label for="departure">Intended arrival date <span>*</span></label><input type="date" id="departure" name="departure" required></div>
+              <div class="field"><label for="returnDate">Intended departure date <span>*</span></label><input type="date" id="returnDate" name="returnDate" required></div>
+              <div class="field"><label for="duration">Length of stay</label><input id="duration" name="duration" readonly placeholder="Calculated automatically"><small class="hint">Calculated from your travel dates.</small></div>
+              <div class="field"><label for="carrier">Carrier's name</label><input id="carrier" name="carrier" autocomplete="off" placeholder="Airline, ship or bus company"></div>
+
+              <h3 class="field-group">Your stay</h3>
+              <div class="field"><label for="accommodation">Accommodation <span>*</span></label><select id="accommodation" name="accommodation" required><option value="">Select an option</option><option>Hotel</option><option>With family or friends</option><option>Rental accommodation</option><option>Other</option></select></div>
+              <div class="field full"><label for="address">Accommodation address (if known)</label><textarea id="address" name="address" rows="2" placeholder="Street, city, postal code"></textarea></div>
+              <div class="field full"><label for="hostName">Name and address of company or individual at your destination</label><textarea id="hostName" name="hostName" rows="2" placeholder="Host, employer, sponsor or organisation (if applicable)"></textarea></div>
+
+              <h3 class="field-group">Travelling companions</h3>
+              <div class="field"><label for="companionName">Accompanying person's name</label><input id="companionName" name="companionName" autocomplete="off" placeholder="If you travel with a companion or guardian"></div>
+              <div class="field"><label for="companionRelation">Relationship</label><input id="companionRelation" name="companionRelation" autocomplete="off" placeholder="e.g. Spouse, parent, brother"></div>
+              <div class="field full">
+                <label id="dependentsLabel">Dependents travelling on the same passport</label>
+                <div class="dep-list" id="dependents" role="group" aria-labelledby="dependentsLabel"></div>
+                <button type="button" class="button secondary dep-add" id="addDependent">+ Add a traveller</button>
+                <small class="hint">Add anyone included on your passport, such as children. Up to 6 people.</small>
+              </div>
+
+              <h3 class="field-group">Visa fee</h3>
+              <div class="field"><label for="payment">Mode of payment <span>*</span></label><select id="payment" name="payment" required><option value="">Select</option><option>Cash</option><option>Cheque</option><option>Free (exempt)</option></select></div>
+              <div class="field" id="chequeNoField" hidden><label for="chequeNo">Cheque number</label><input id="chequeNo" name="chequeNo" autocomplete="off" placeholder="Cheque number"></div>
+              <div class="field" id="chequeDateField" hidden><label for="chequeDate">Cheque date</label><input type="date" id="chequeDate" name="chequeDate"></div>
+            </div>
+          </div>
+          <div class="form-step" data-step="2">
+            <div class="upload-intro"><div class="upload-symbol">↥</div><div><strong>Prepare your supporting documents</strong><p>Select the files you have ready. Accepted formats are PDF, JPG and PNG.</p></div></div>
+            <div class="upload-list">
+              <label class="upload-row" for="passportFile"><span class="file-symbol">▧</span><span class="upload-text"><strong>Passport copy <span>*</span></strong><small>Identity page, clear and readable · PDF, JPG or PNG</small><em class="file-name" id="passportFileName">Choose a file</em></span><span class="upload-action">Browse files</span><input type="file" id="passportFile" accept=".pdf,.jpg,.jpeg,.png" required></label>
+              <label class="upload-row" for="photoFile"><span class="file-symbol">▧</span><span class="upload-text"><strong>Passport-size photo</strong><small>Recent photograph · JPG or PNG</small><em class="file-name" id="photoFileName">Optional</em></span><span class="upload-action">Browse files</span><input type="file" id="photoFile" accept=".jpg,.jpeg,.png"></label>
+              <label class="upload-row" for="bookingFile"><span class="file-symbol">▧</span><span class="upload-text"><strong>Travel booking or itinerary</strong><small>Flight reservation or planned itinerary · PDF or image</small><em class="file-name" id="bookingFileName">Optional</em></span><span class="upload-action">Browse files</span><input type="file" id="bookingFile" accept=".pdf,.jpg,.jpeg,.png"></label>
+              <label class="upload-row" for="proofFile"><span class="file-symbol">▧</span><span class="upload-text"><strong>Proof of accommodation / funds</strong><small>Supporting evidence, if required for your visa type</small><em class="file-name" id="proofFileName">Optional</em></span><span class="upload-action">Browse files</span><input type="file" id="proofFile" accept=".pdf,.jpg,.jpeg,.png"></label>
+            </div>
+            <div class="info-note"><span>ⓘ</span><p>Document requirements vary by destination and visa category. Check the relevant embassy or consulate website before applying.</p></div>
+          </div>
+          <div class="form-step" data-step="3">
+            <div class="review-banner"><div><strong>One last look.</strong><p>Review your details carefully. You can go back to make changes before finishing.</p></div></div>
+            <div id="reviewContent" class="review-content"></div>
+            <label class="consent-check"><input type="checkbox" id="confirmAccuracy"><span>I certify that the information entered above is accurate, and that I will abide by the laws of the destination country during my stay.</span></label>
+            <div class="field-grid sign-grid"><div class="field"><label for="signName">Signature <span>*</span></label><input id="signName" name="signName" autocomplete="name" placeholder="Type your full name"></div><div class="field"><label for="signDate">Date</label><input type="date" id="signDate" name="signDate"></div></div>
+          </div>
+          <div class="form-error" id="formError" role="alert" aria-live="polite"></div>
+          <div class="form-actions"><button type="button" id="backBtn" class="button secondary" hidden>← Back</button><span class="save-note"><span class="save-dot"></span> Your progress stays in this session</span><button type="button" id="nextBtn" class="button primary">Continue <span>→</span></button></div>
+        </form>
+      </section>
+      <section class="success-card" id="successCard" hidden aria-live="polite">
+        <div class="success-icon" aria-hidden="true">✓</div>
+        <div class="section-kicker">APPLICATION SUBMITTED</div>
+        <h2 id="successTitle" tabindex="-1">Your application has been submitted</h2>
+        <p class="success-lead" id="successLead"></p>
+        <div class="ref-box">
+          <div><small>Your reference number</small><strong id="refNumber" dir="ltr"></strong></div>
+          <button type="button" class="button secondary" id="copyRef">Copy</button>
+        </div>
+        <div class="review-section success-summary"><h3>Summary</h3><div class="review-items" id="successSummary"></div></div>
+        <div class="next-steps">
+          <h3>What to do next</h3>
+          <ol>
+            <li><div><strong>Keep your reference number</strong><span>You will need it whenever you contact us about this application.</span></div></li>
+            <li><div><strong>Save a copy</strong><span>Print this confirmation or save it as a PDF for your records.</span></div></li>
+            <li><div><strong>Keep your documents handy</strong><span>Your original passport and supporting documents may be requested.</span></div></li>
+          </ol>
+        </div>
+        <div class="success-actions">
+          <button type="button" class="button secondary" id="printBtn">Print confirmation</button>
+          <button type="button" class="button primary" id="newAppBtn">Start a new application</button>
+        </div>
+      </section>
+    </div>
+    <footer class="page-footer"><span><img class="foot-logo" src="images/logo-on-light.png" alt="Go Fly Travel"></span><span>Accessible by design</span></footer>
+  </main>
+</div>
+<div class="lp" id="welcomePage">
+  <header class="lp-nav">
+    <div class="lp-wrap lp-nav-inner">
+      <a class="lp-brand" href="#top" aria-label="Go Fly Travel home"><img src="images/logo-on-light.png" alt="Go Fly Travel"></a>
+      <nav class="lp-links" aria-label="Welcome navigation">
+        <a href="#lp-home" data-i18n="nav_home">Home</a>
+        <a href="#lp-services" data-i18n="nav_services">Services</a>
+        <a href="#lp-destinations" data-i18n="nav_dest">Destinations</a>
+        <a href="#lp-contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="lp-nav-actions">
+        <button class="lp-lang" id="lpLang" type="button" aria-label="Change language">文 <span id="lpLangLabel">English</span>⌄</button>
+        <button class="lp-btn primary sm" type="button" data-start><span data-i18n="cta_apply">Apply now</span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="lp-hero" id="lp-home">
+    <div class="lp-wrap lp-hero-grid">
+      <div>
+        <div class="lp-eyebrow"><i></i> <span data-i18n="eyebrow">GUIDED VISA APPLICATIONS</span></div>
+        <h1 class="lp-title"><span data-i18n="title_a">Your gateway to the world</span> <span data-i18n="title_b">starts right here.</span></h1>
+        <p class="lp-lead" data-i18n="lead">A simple, guided way to prepare your visa application. Take it one step at a time and review everything before you finish.</p>
+        <div class="lp-cta">
+          <button class="lp-btn primary" type="button" data-start><span data-i18n="cta_start">Start your application</span> <span class="lp-arrow">→</span></button>
+          <a class="lp-btn ghost" href="#lp-services" data-i18n="cta_discover">Discover our services</a>
+        </div>
+        <div class="lp-stats">
+          <div class="lp-stat"><strong>4</strong><span data-i18n="stat1">Guided steps</span></div>
+          <div class="lp-stat"><strong>8+</strong><span data-i18n="stat2">Destinations</span></div>
+          <div class="lp-stat"><strong>24/7</strong><span data-i18n="stat3">Online access</span></div>
+        </div>
+      </div>
+      <div class="lp-tiles" aria-hidden="true">
+        <div class="lp-tile t1"><strong data-i18n="tile1">Umrah</strong><small data-i18n="tile1s">Pilgrimage visas</small></div>
+        <div class="lp-tile t2"><strong data-i18n="tile2">Hotels</strong><small data-i18n="tile2s">Stay with confidence</small></div>
+        <div class="lp-tile t3"><strong data-i18n="tile3">Flights</strong><small data-i18n="tile3s">Fly with ease</small></div>
+        <div class="lp-tile t4"><strong data-i18n="tile4">Tours</strong><small data-i18n="tile4s">Discover more</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-trust">
+    <div class="lp-wrap lp-trust-grid">
+      <div class="lp-trust-item"><span class="lp-trust-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h9"/></svg></span><div><h3 data-i18n="tr1h">Clear and simple</h3><p data-i18n="tr1p">Plain-language steps from start to finish</p></div></div>
+      <div class="lp-trust-item"><span class="lp-trust-icon">◎</span><div><h3 data-i18n="tr2h">Many destinations</h3><p data-i18n="tr2p">Choose from popular visa destinations</p></div></div>
+      <div class="lp-trust-item"><span class="lp-trust-icon">✓</span><div><h3 data-i18n="tr3h">Built-in checks</h3><p data-i18n="tr3p">Field and date validation as you go</p></div></div>
+      <div class="lp-trust-item"><span class="lp-trust-icon">?</span><div><h3 data-i18n="tr4h">Help along the way</h3><p data-i18n="tr4p">Hints under every field that needs one</p></div></div>
+    </div>
+  </section>
+
+  <section class="lp-section" id="lp-services">
+    <div class="lp-wrap">
+      <div class="lp-head"><span class="lp-kicker" data-i18n="sv_kicker">OUR SERVICES</span><h2 data-i18n="sv_h">Everything you need for your trip</h2><p data-i18n="sv_p">From your first form to your final review, every detail is organised in one place.</p></div>
+      <div class="lp-services">
+        <article class="lp-card"><span class="lp-card-icon">▤</span><h3 data-i18n="s1h">Online visa application</h3><p data-i18n="s1p">A guided, four-step application you can complete at your own pace.</p><ul><li data-i18n="s1a">Step-by-step guidance</li><li data-i18n="s1b">Review before finishing</li><li data-i18n="s1c">Clear progress indicator</li></ul><div class="lp-card-actions"><button class="lp-btn primary sm" type="button" data-start data-i18n="btn_start">Start</button></div></article>
+        <article class="lp-card"><span class="lp-card-icon">↥</span><h3 data-i18n="s2h">Document preparation</h3><p data-i18n="s2p">Know exactly which supporting files to have ready.</p><ul><li data-i18n="s2a">Document checklist</li><li data-i18n="s2b">Passport &amp; photo guidance</li><li data-i18n="s2c">Accepted file formats</li></ul><div class="lp-card-actions"><button class="lp-btn ghost sm" type="button" data-open-checklist data-i18n="btn_checklist">View checklist</button></div></article>
+        <article class="lp-card"><span class="lp-card-icon">✈</span><h3 data-i18n="s3h">Travel advice</h3><p data-i18n="s3p">Friendly recommendations on where to stay and where to go.</p><ul><li data-i18n="s3a">Hotel recommendations</li><li data-i18n="s3b">Destination ideas</li><li data-i18n="s3c">Tips for a smooth stay</li></ul><div class="lp-card-actions"><a class="lp-btn primary sm" href="#lp-destinations" data-i18n="btn_explore">Explore</a></div></article>
+      </div>
+      <div class="lp-badges">
+        <div class="lp-badge"><strong data-i18n="b1h">Simple process</strong><span data-i18n="b1p">4 clear steps</span></div>
+        <div class="lp-badge"><strong data-i18n="b2h">Travel advice</strong><span data-i18n="b2p">Hotels &amp; destinations</span></div>
+        <div class="lp-badge"><strong data-i18n="b3h">Accessible</strong><span data-i18n="b3p">Keyboard &amp; screen-reader friendly</span></div>
+        <div class="lp-badge"><strong data-i18n="b4h">Always available</strong><span data-i18n="b4p">Open any time</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-section lp-dest-wrap" id="lp-destinations">
+    <div class="lp-wrap">
+      <div class="lp-head"><span class="lp-kicker" data-i18n="d_kicker">DESTINATIONS</span><h2 data-i18n="d_h">Choose where you want to go</h2><p data-i18n="d_p">Pick a destination to begin your application.</p></div>
+      <div class="lp-dests">
+        <button class="lp-dest" type="button" data-start><span class="lp-flag">🇫🇷</span><span><strong data-i18n="c_fr">France</strong><small data-i18n="c_fr_c">Paris</small></span></button>
+        <button class="lp-dest" type="button" data-start><span class="lp-flag">🇪🇸</span><span><strong data-i18n="c_es">Spain</strong><small data-i18n="c_es_c">Barcelona</small></span></button>
+        <button class="lp-dest" type="button" data-start><span class="lp-flag">🇮🇹</span><span><strong data-i18n="c_it">Italy</strong><small data-i18n="c_it_c">Rome</small></span></button>
+        <button class="lp-dest" type="button" data-start><span class="lp-flag">🇩🇪</span><span><strong data-i18n="c_de">Germany</strong><small data-i18n="c_de_c">Berlin</small></span></button>
+        <button class="lp-dest" type="button" data-start><span class="lp-flag">🇨🇦</span><span><strong data-i18n="c_ca">Canada</strong><small data-i18n="c_ca_c">Montreal</small></span></button>
+        <button class="lp-dest" type="button" data-start><span class="lp-flag">🇬🇧</span><span><strong data-i18n="c_uk">United Kingdom</strong><small data-i18n="c_uk_c">London</small></span></button>
+        <button class="lp-dest" type="button" data-start><span class="lp-flag">🇺🇸</span><span><strong data-i18n="c_us">United States</strong><small data-i18n="c_us_c">New York</small></span></button>
+        <button class="lp-dest" type="button" data-start><span class="lp-flag">🇹🇷</span><span><strong data-i18n="c_tr">Turkey</strong><small data-i18n="c_tr_c">Istanbul</small></span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-section" style="padding-top:0">
+    <div class="lp-wrap lp-final">
+      <h2 data-i18n="f_h">Ready for your next trip?</h2>
+      <p data-i18n="f_p">Begin your application now and review every detail before you finish.</p>
+      <div class="lp-cta">
+        <button class="lp-btn primary" type="button" data-start><span data-i18n="cta_start2">Start your application</span> <span class="lp-arrow">→</span></button>
+        <button class="lp-btn ghost" type="button" data-start="help" data-i18n="f_help">Need help?</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="lp-footer" id="lp-contact">
+    <div class="lp-wrap">
+      <div class="lp-footer-grid">
+        <div><div class="lp-brand"><img src="images/logo-on-dark.png" alt="Go Fly Travel"></div><p data-i18n="ft_about">Your journey, simplified. A clearer way to prepare your visa application.</p></div>
+        <div><h4 data-i18n="ft_links">QUICK LINKS</h4><ul><li><a href="#lp-services" data-i18n="nav_services">Services</a></li><li><a href="#lp-destinations" data-i18n="nav_dest">Destinations</a></li></ul></div>
+        <div><h4 data-i18n="ft_contact">CONTACT</h4><ul><li>help@example.com</li><li data-i18n="ft_hours">Support · Always online</li></ul></div>
+      </div>
+    </div>
+  </footer>
+</div>
+<dialog class="lp-dialog" id="lpChecklist" aria-labelledby="lpChecklistTitle">
+  <div class="lp-dialog-head">
+    <div><span class="lp-kicker" data-i18n="ck_kicker">DOCUMENT CHECKLIST</span><h2 id="lpChecklistTitle" data-i18n="ck_h">What you need to apply</h2><p data-i18n="ck_p">Have these ready before you begin so your application takes just a few minutes.</p></div>
+    <button class="lp-dialog-close" type="button" id="lpChecklistClose" aria-label="Close">×</button>
+  </div>
+  <ul class="lp-ck">
+    <li><span class="lp-ck-n">1</span><div><strong data-i18n="ck1h">Valid passport</strong><small data-i18n="ck1p">Check that it is valid for your whole trip and note the passport number.</small></div></li>
+    <li><span class="lp-ck-n">2</span><div><strong data-i18n="ck2h">Travel dates and destination</strong><small data-i18n="ck2p">Your intended arrival and departure dates and the country you are visiting.</small></div></li>
+    <li><span class="lp-ck-n">3</span><div><strong data-i18n="ck3h">Supporting documents</strong><small data-i18n="ck3p">Passport copy (required), passport-size photo, travel booking or itinerary, and proof of accommodation or funds. PDF, JPG or PNG.</small></div></li>
+    <li><span class="lp-ck-n">4</span><div><strong data-i18n="ck4h">Contact email address</strong><small data-i18n="ck4p">An email you can access for application updates.</small></div></li>
+  </ul>
+  <p class="lp-ck-note" data-i18n="ck_note">Requirements vary by destination and visa type. Check the relevant embassy or consulate website before applying.</p>
+  <div class="lp-dialog-actions">
+    <button class="lp-btn ghost" type="button" id="lpChecklistDone" data-i18n="ck_close">Close</button>
+    <button class="lp-btn primary" type="button" id="lpChecklistStart" data-start><span data-i18n="cta_start">Start your application</span> <span class="lp-arrow">→</span></button>
+  </div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"><span>✓</span><div><strong id="toastTitle">Copied</strong><p id="toastText"></p></div><button id="closeToast" type="button" aria-label="Close message">×</button></div>
+<script src="script.js"></script>
+<script src="welcome.js"></script>
+</body></html>
